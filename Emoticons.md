@@ -103,4 +103,6 @@
 
 # Results for detected *potential* arbitrages
 
-None
+*   Profit: 0.86€	448720-:paint_a_rainbow:	| craft pack: None gems (1.28€) | sell for 2.14€ (2.47€ incl. fee) (#=1)
+*   Profit: 0.73€	522340-:dogtrio:	| craft pack: None gems (1.92€) | sell for 2.65€ (3.06€ incl. fee) (#=1)
+*   Profit: 0.50€	205610-:weed:	| craft pack: None gems (1.92€) | sell for 2.42€ (2.79€ incl. fee) (#=1)
