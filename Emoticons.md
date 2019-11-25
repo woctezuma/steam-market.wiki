@@ -103,6 +103,6 @@
 
 # Results for detected *potential* arbitrages
 
-*   Profit: 0.86€	[448720-:paint_a_rainbow:](https://www.steamcardexchange.net/index.php?gamepage-appid-448720)	| craft pack: None gems (1.28€) | sell for 2.14€ (2.47€ incl. fee) (#=1)
-*   Profit: 0.73€	[522340-:dogtrio:](https://www.steamcardexchange.net/index.php?gamepage-appid-522340)	| craft pack: None gems (1.92€) | sell for 2.65€ (3.06€ incl. fee) (#=1)
-*   Profit: 0.50€	[205610-:weed:](https://www.steamcardexchange.net/index.php?gamepage-appid-205610)	| craft pack: None gems (1.92€) | sell for 2.42€ (2.79€ incl. fee) (#=1)
+*   Profit: 0.86€	[[store](https://store.steampowered.com/app/448720/)][[market](https://steamcommunity.com/market/listings/753/448720-%3Apaint_a_rainbow%3A/)] [448720-:paint_a_rainbow:](https://www.steamcardexchange.net/index.php?gamepage-appid-448720)	| craft pack: None gems (1.28€) | sell for 2.14€ (2.47€ incl. fee) (#=1)
+*   Profit: 0.73€	[[store](https://store.steampowered.com/app/522340/)][[market](https://steamcommunity.com/market/listings/753/522340-%3Adogtrio%3A/)] [522340-:dogtrio:](https://www.steamcardexchange.net/index.php?gamepage-appid-522340)	| craft pack: None gems (1.92€) | sell for 2.65€ (3.06€ incl. fee) (#=1)
+*   Profit: 0.50€	[[store](https://store.steampowered.com/app/205610/)][[market](https://steamcommunity.com/market/listings/753/205610-%3Aweed%3A/)] [205610-:weed:](https://www.steamcardexchange.net/index.php?gamepage-appid-205610)	| craft pack: None gems (1.92€) | sell for 2.42€ (2.79€ incl. fee) (#=1)
