@@ -41,6 +41,8 @@
 
 # Results for detected *potential* arbitrages
 
+**⚠️ Most of the packs below are actually not marketable!**
+
 1.   Profit: 14.59€	[[store](https://store.steampowered.com/app/537180/)][[market](https://steamcommunity.com/market/listings/753/537180-Digimon%20Masters%20Online%20Booster%20Pack/)] [537180-Digimon Masters Online Booster Pack](https://www.steamcardexchange.net/index.php?gamepage-appid-537180)	| craft pack: 429 gems (0.12€) | sell for 14.71€ (16.99€ incl. fee) (#=1)
 1.   Profit: 14.20€	[[store](https://store.steampowered.com/app/224260/)][[market](https://steamcommunity.com/market/listings/753/224260-No%20More%20Room%20in%20Hell%20Booster%20Pack/)] [224260-No More Room in Hell Booster Pack](https://www.steamcardexchange.net/index.php?gamepage-appid-224260)	| craft pack: 750 gems (0.22€) | sell for 14.42€ (16.65€ incl. fee) (#=1)
 1.   Profit: 2.10€	[[store](https://store.steampowered.com/app/816020/)][[market](https://steamcommunity.com/market/listings/753/816020-JUMP%20FORCE%20Booster%20Pack/)] [816020-JUMP FORCE Booster Pack](https://www.steamcardexchange.net/index.php?gamepage-appid-816020)	| craft pack: 1200 gems (0.35€) | sell for 2.45€ (2.83€ incl. fee) (#=1)
